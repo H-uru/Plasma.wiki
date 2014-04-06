@@ -6,7 +6,8 @@ General Cleanup
 
 * Untangle the circular pnNucleusInc and pnTimer dependency.
 
-* Investigate changing hsThread to be a wrapper over `std::thread`.
+* Investigate changing hsThread to be a wrapper over `std::thread`.  
+  ([@Zrax](https://github.com/Zrax) is working on this)
 
 * Fix warnings from Coverity code analysis.
 
@@ -37,14 +38,14 @@ Kill pnAsyncCore/pnAsyncCoreExe
 * Rewrite pnAsyncCore/pnAcTimer as a pnTimer class using hsThread and hsTimer.
 
 * Rewrite most of the netcode to be based on plSockets.  
-  (@dpogue is semi-in-progress with this)
+  ([@dpogue](https://github.com/dpogue) is semi-in-progress with this)
 
 
 Cross-Platform ([#5](https://github.com/H-uru/Plasma/issues/5))
 -------------------
 
 * Replace PhysX with Bullet. [#4](https://github.com/H-uru/Plasma/issues/4)  
-  (@Deledrius has some progress here)
+  ([@Deledrius](https://github.com/Deledrius) has some progress here)
 
 * Replace Win32-specific input handling with keycode.
 
@@ -70,7 +71,7 @@ Cross-Platform ([#5](https://github.com/H-uru/Plasma/issues/5))
 ------------
 
 * Replace PhysX with Bullet. [#4](https://github.com/H-uru/Plasma/issues/4)  
-  (@Deledrius has some progress here)
+  ([@Deledrius](https://github.com/Deledrius) has some progress here)
 
 * Track down and fix 32-bit assumptions throughout the codebase.  
   Hint: Build with 64-bit MinGW, identify and fix 64-bit issues.
