@@ -88,3 +88,12 @@ Cross-Platform ([#5](https://github.com/H-uru/Plasma/issues/5))
     * g++ (32, 64)
     * clang (32, 64)
     * MinGW g++ cross-compile (32, 64)
+
+
+Restore Single-Player
+---------------------
+
+* Refactor plVault to not be tightly coupled to the eap netcode.
+  * BONUS: Restore old creatable vault types (the current ones are a double-free disaster)
+
+* Separate network logic from linking.
