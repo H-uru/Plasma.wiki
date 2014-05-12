@@ -23,7 +23,8 @@ General Cleanup
 Kill pnUtils
 ------------
 
-* Merge pnUtils/pnUtTime stuff into pnTimer/hsTimer.
+* Merge pnUtils/pnUtTime stuff into pnTimer/hsTimer. [#418](https://github.com/H-uru/Plasma/pull/418)  
+  ([@dpogue](http://github.com/dpogue) is working on this)
 
 * Deprecate all of pnUtils/pnUtStr by replacing uses with plString or standard
   C library string functions.
@@ -49,7 +50,8 @@ Cross-Platform ([#5](https://github.com/H-uru/Plasma/issues/5))
 
 * Replace Win32-specific input handling with keycode.
 
-* Port the GUI tools from Win32 over to Qt.
+* Port the GUI tools from Win32 over to Qt. [#413](https://github.com/H-uru/Plasma/pull/413)  
+  ([@zrax](http://github.com/zrax) has done most of these)
 
 * Pull non-DirectX-specific code from plDXPipeline into a base class. [#2](https://github.com/H-uru/Plasma/issues/2)
 
