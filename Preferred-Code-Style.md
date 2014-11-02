@@ -151,7 +151,7 @@ public:
 };
 ```
 
-Explicitly call out overloaded functions
+Explicitly call out overridden virtual functions
 
 ```c++
 class plFoo : public plBar
