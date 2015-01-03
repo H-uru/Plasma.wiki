@@ -47,7 +47,7 @@ Cross-Platform ([#5](https://github.com/H-uru/Plasma/issues/5))
 
 * Replace Win32-specific input handling with keycode.
 
-* Pull non-DirectX-specific code from plDXPipeline into a base class. [#2](https://github.com/H-uru/Plasma/issues/2)
+* Pull non-DirectX-specific code from plDXPipeline into a base class. [#2](https://github.com/H-uru/Plasma/issues/2)  
   ([@dpogue](http://github.com/dpogue) is working on GL pipeline stuff)
 
 * Validate the `target_link_libraries` for all of the Plasma sub-projects. [#383](https://github.com/H-uru/Plasma/issues/383)
