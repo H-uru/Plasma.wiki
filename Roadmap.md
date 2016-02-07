@@ -6,9 +6,6 @@ General Cleanup
 
 * Untangle the circular pnNucleusInc and pnTimer dependency.
 
-* Investigate changing hsThread to be a wrapper over `std::thread`. [#459](https://github.com/H-uru/Plasma/pull/459)  
-  ([@Zrax](https://github.com/Zrax) is working on this)
-
 * Fix warnings from Coverity code analysis.
 
 * Replace Ogg Vorbis with Opus for audio files.
