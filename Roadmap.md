@@ -86,6 +86,5 @@ Restore Single-Player
 ---------------------
 
 * Refactor plVault to not be tightly coupled to the eap netcode.
-  * BONUS: Restore old creatable vault types (the current ones are a double-free disaster)
 
 * Separate network logic from linking.
