@@ -4,8 +4,6 @@ Plasma Roadmap
 General Cleanup
 ---------------
 
-* Untangle the circular pnNucleusInc and pnTimer dependency.
-
 * Fix warnings from Coverity code analysis.
 
 * Replace Ogg Vorbis with Opus for audio files.
