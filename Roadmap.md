@@ -8,8 +8,6 @@ General Cleanup
 
 * Replace Ogg Vorbis with Opus for audio files.
 
-* Replace Speex with Opus for voice chat data.
-
 * Replace any EAX code with OpenAL EFX. [#8](https://github.com/H-uru/Plasma/issues/8)
 
 
@@ -18,11 +16,11 @@ Kill pnUtils
 
 * Deprecate pnUtils/pnUtTime's `GetTimeMs()` and use hsTimer instead.
 
-* Deprecate all of pnUtils/pnUtStr by replacing uses with plString or standard
+* Deprecate all of pnUtils/pnUtStr by replacing uses with ST::string or standard
   C library string functions.
 
 * Continued conversion of `std::string`, `std::wstring`, `char*`, and `wchar*`
-  to plString when used in Plasma classes.
+  to ST::string when used in Plasma classes.
 
 
 Kill pnAsyncCore/pnAsyncCoreExe
@@ -37,8 +35,7 @@ Kill pnAsyncCore/pnAsyncCoreExe
 Cross-Platform ([#5](https://github.com/H-uru/Plasma/issues/5))
 -------------------
 
-* Replace PhysX with Bullet. [#4](https://github.com/H-uru/Plasma/issues/4)  
-  ([@Deledrius](https://github.com/Deledrius) has some progress here)
+* Update PhysX 2.6 dependency, see also [#4](https://github.com/H-uru/Plasma/issues/4) and [#578](https://github.com/H-uru/Plasma/issues/578)
 
 * Replace Win32-specific input handling with keycode.
 
@@ -62,8 +59,7 @@ Cross-Platform ([#5](https://github.com/H-uru/Plasma/issues/5))
 64-bit ([#34](https://github.com/H-uru/Plasma/issues/34))
 ------------
 
-* Replace PhysX with Bullet. [#4](https://github.com/H-uru/Plasma/issues/4)  
-  ([@Deledrius](https://github.com/Deledrius) has some progress here)
+* Update PhysX 2.6 dependency, see also [#4](https://github.com/H-uru/Plasma/issues/4) and [#578](https://github.com/H-uru/Plasma/issues/578)
 
 * Track down and fix 32-bit assumptions throughout the codebase.  
   Hint: Build with 64-bit MinGW, identify and fix 64-bit issues.
