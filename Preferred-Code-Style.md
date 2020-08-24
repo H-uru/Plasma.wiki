@@ -69,7 +69,7 @@ else
 
 ### Empty blocks
 
-Don't leave a blank line for the close brace.
+Don't put closing braces on their own line.
 
 ```c++
 void Foo() { }
@@ -246,8 +246,8 @@ std::pair<int> x { 5, 10 };
 Unary operators should have no space between themselves and their operand.
 
 ```c++
- if (!fPointer)
-     return false;
+if (!fPointer)
+    return false;
 ```
 
 Binary (and ternary) operators should have spaces on both sides.
