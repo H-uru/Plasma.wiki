@@ -19,8 +19,6 @@ General Codebase Cleanups
 64-bit Client Support ([#34](https://github.com/H-uru/Plasma/issues/34))
 ---------------------
 
-* **In Progress: [@Hoikas](https://github.com/Hoikas) >** Update PhysX 2.6 dependency to PhysX 4.1 ([#4](https://github.com/H-uru/Plasma/issues/4), [#578](https://github.com/H-uru/Plasma/issues/578))
-
 * Track down and fix 32-bit assumptions throughout the codebase.
 
 * Fix errors and warnings for the following compilers:  
@@ -36,8 +34,6 @@ General Codebase Cleanups
 
 Cross-Platform ([#5](https://github.com/H-uru/Plasma/issues/5))
 --------------
-
-* **In Progress: [@Hoikas](https://github.com/Hoikas) >** Update PhysX 2.6 dependency to PhysX 4.1 ([#4](https://github.com/H-uru/Plasma/issues/4), [#578](https://github.com/H-uru/Plasma/issues/578))
 
 * **In Progress: [@dpogue](https://github.com/dpogue) >** Write an OpenGL-based rendering backend for Linux ([#2](https://github.com/H-uru/Plasma/issues/2))
 
