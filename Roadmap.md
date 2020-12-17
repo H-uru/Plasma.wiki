@@ -1,6 +1,8 @@
 Plasma Roadmap
 ==============
 
+We've trying to consolidate our planning and roadmap discussions in [GitHub Discussions](https://github.com/H-uru/Plasma/discussions). If you see something here that you're curious about and there's no existing discussion for it, feel free to start one!
+
 General Codebase Cleanups
 -------------------------
 
