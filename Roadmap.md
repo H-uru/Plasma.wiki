@@ -18,28 +18,11 @@ General Codebase Cleanups
   * pfGameGUI ([#473](https://github.com/H-uru/Plasma/issues/473))
   * Logging throughout the engine ([#480](https://github.com/H-uru/Plasma/issues/480))
 
-64-bit Client Support ([#34](https://github.com/H-uru/Plasma/issues/34))
----------------------
-
-* Track down and fix 32-bit assumptions throughout the codebase.
-
-* Fix errors and warnings for the following compilers:  
-  * **Windows:**
-    * MSVC (32, 64)
-    * clang (32, 64)  
-  * **macOS:**
-    * Xcode clang (32, 64)  
-  * **Linux:**
-    * g++ (32, 64)
-    * clang (32, 64)
-
 
 Cross-Platform ([#5](https://github.com/H-uru/Plasma/issues/5))
 --------------
 
 * **In Progress: [@dpogue](https://github.com/dpogue) >** Write an OpenGL-based rendering backend for Linux ([#2](https://github.com/H-uru/Plasma/issues/2))
-
-* Validate the `target_link_libraries` for all of the Plasma sub-projects ([#383](https://github.com/H-uru/Plasma/issues/383))
 
 * Fix errors and warnings for the following compilers:  
   * **Windows:**
