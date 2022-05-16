@@ -24,6 +24,6 @@ For example, if a user executes the following actions: (starting in normal mode)
 - Press Ctrl+D
 - Press Enter
 
-The message data would look something like this: `<NormalStart>The D'ni word for peace is <DniStart>sora<DniEnd>` with the two kinds of invisible special characters indicated between brackets. After these actions, the input mode is reset to normal (note that, had the second Ctrl+D not been pressed, then the input mode would remain as D'ni after sending the message). The message is displayed as expected: the four characters of the word 'sora' are displayed in the D'ni font.
+The message data would look something like this: `<NormalStart>The D'ni word for peace is <DniStart>sora<NormalStart>` with the two kinds of invisible special characters indicated between brackets. After these actions, the input mode is reset to normal (note that, had the second Ctrl+D not been pressed, then the input mode would remain as D'ni after sending the message). The message is displayed as expected: the four characters of the word 'sora' are displayed in the D'ni font.
 
 If possible, the two special characters would be chosen in such a way that they render as invisible even on older clients, so that users on those clients would simply see: "The D'ni word for peace is sora", all in normal font.
