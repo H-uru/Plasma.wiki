@@ -16,7 +16,7 @@ One part of the implementation is the question of how to represent the normal vs
 
 Alternatively just a single special character could be used: "switch mode". However, two special characters are probably more future-proof, less error-prone, and allow each message to start with either of the two characters based on the currently active mode (see below).
 
-For example, if a user executes the following actions:
+For example, if a user executes the following actions: (starting in normal mode)
 
 - Type "The D'ni word for peace is "
 - Press Ctrl+D
