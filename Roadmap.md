@@ -27,18 +27,21 @@ Cross-Platform ([#5](https://github.com/H-uru/Plasma/issues/5))
 * Fix errors and warnings for the following compilers:  
   * **Windows:**
     * MSVC (32)
-    * clang (32)  
-  * **macOS:**
-    * Xcode clang (32)  
-  * **Linux:**
-    * g++ (32)
     * clang (32)
+    * MSVC (64)
+    * clang (64)  
+  * **macOS:**
+    * Xcode clang (64)
+    * Xcode clang (arm64)  
+  * **Linux:**
+    * g++ (64)
+    * clang (64)
 
 
 Wish List
 ---------
 
-* Replace any EAX code with OpenAL EFX ([#8](https://github.com/H-uru/Plasma/issues/8), and talk to [@Deledrius](https://github.com/Deledrius))
+* Replace any EAX code with OpenAL EFX ([#8](https://github.com/H-uru/Plasma/issues/8) & [#1000](https://github.com/H-uru/Plasma/pulls/1000), and talk to [@Deledrius](https://github.com/Deledrius))
 
 * Improve rendering efficiency
   * Avatar skinning and shadows are factors here
