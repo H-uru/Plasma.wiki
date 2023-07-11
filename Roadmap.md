@@ -14,10 +14,6 @@ General Codebase Cleanups
 * Continued conversion of `std::string`, `std::wstring`, `char*`, and `wchar*`
   to `ST::string` when used in Plasma classes.
 
-  * pfConsole ([#479](https://github.com/H-uru/Plasma/issues/479))
-  * pfGameGUI ([#473](https://github.com/H-uru/Plasma/issues/473))
-  * Logging throughout the engine ([#480](https://github.com/H-uru/Plasma/issues/480))
-
 
 Cross-Platform ([#5](https://github.com/H-uru/Plasma/issues/5))
 --------------
@@ -54,4 +50,3 @@ Wish List
 * Replace Ogg Vorbis with Opus for audio files.
 
 * Other Quality of Life improvements
-  * Windows DPI scaling ([#636](https://github.com/H-uru/Plasma/issues/636))
