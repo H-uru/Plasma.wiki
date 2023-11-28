@@ -58,7 +58,7 @@ Build Configuration Flags
 
 * `PLASMA_BUILD_RESOURCE_DAT`
 
-    Whether to build the resource.dat file resources at compile time. Default depends on whether Python, Pillow, and CairoSVG can be found (needed for generating PNG assets from the SVG source files before bundling into resources.dat).
+    Whether to build the resource.dat file resources at compile time. Default depends on whether Python, Pillow, and CairoSVG can be found (needed for generating PNG assets from the SVG source files before bundling into resource.dat).
 
 * `PLASMA_UNITY_BUILD`
 
