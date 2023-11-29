@@ -88,6 +88,10 @@ Build Feature Flags
 
     Whether to build Plasma with the (incomplete) OpenGL rendering pipeline. Default is `ON` if the libepoxy library is found.
 
+* `PLASMA_PIPELINE_METAL`
+
+    Whether to build Plasma with the Apple Metal rendering pipeline. Default is `ON` if compiling on an Apple system (i.e., macOS).
+
 * `PLASMA_RESMGR_DEBUGGING`
 
     Whether to enable verbose plResManager debugging logs. Default is `OFF`.
