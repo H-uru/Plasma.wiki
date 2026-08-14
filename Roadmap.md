@@ -40,12 +40,12 @@ Wish List
 * Replace any EAX code with OpenAL EFX ([#8](https://github.com/H-uru/Plasma/issues/8) & [#1000](https://github.com/H-uru/Plasma/pulls/1000), and talk to [@Deledrius](https://github.com/Deledrius))
 
 * Improve rendering efficiency
-  * Avatar skinning and shadows are factors here
+  * Avatar skinning and shadows ([#113](https://github.com/H-uru/Plasma/issues/113)) are factors here
 
 * Improve object cloning performance
   * Avoid hitting the disk for each avatar that loads
 
-* Restore the ability to run a single-player offline version for Age testing
+* Restore the ability to run a single-player offline version for Age testing ([#1033](https://github.com/H-uru/Plasma/discussions/1033))
 
 * Replace Ogg Vorbis with Opus for audio files.
 
