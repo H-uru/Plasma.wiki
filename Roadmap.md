@@ -46,7 +46,3 @@ Wish List
   * Avoid hitting the disk for each avatar that loads
 
 * Restore the ability to run a single-player offline version for Age testing ([#1033](https://github.com/H-uru/Plasma/discussions/1033))
-
-* Replace Ogg Vorbis with Opus for audio files.
-
-* Other Quality of Life improvements
