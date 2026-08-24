@@ -6,8 +6,6 @@ We've trying to consolidate our planning and roadmap discussions in [GitHub Disc
 General Codebase Cleanups
 -------------------------
 
-* Fix warnings from Coverity code analysis.
-
 * Deprecate all of pnUtils/pnUtStr by replacing uses with `ST::string` or standard
   C library string functions.
 
